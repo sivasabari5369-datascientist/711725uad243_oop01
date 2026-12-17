@@ -153,7 +153,7 @@
     {
       "module_id": "m1-classes-objects",
       "title": "Classes and objects",
-      "best_percent": 95,
+      "best_percent": 100,
       "needed_percent": 60,
       "passed": true
     },
