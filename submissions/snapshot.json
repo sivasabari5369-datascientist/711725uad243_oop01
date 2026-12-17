@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:28:52Z",
+  "generated_at": "2026-12-17T08:29:25Z",
   "installation_id": "2aab90f3-6a0f-41b3-8ee4-d0885fcd15cb",
   "integrity_flags": [],
-  "log_head_hash": "c8d3f5818bdc92835e5735cca35517420db7d00f393d9b275e079985795811bb",
-  "log_head_seq": 107,
-  "previous_commit": "85f3cf77aff958fe7368f670350ad5855657642e",
-  "previous_snapshot_hash": "dfeda8ba6013a4f1ace890d6cd2700cfc92d5fa4264a873bc78de3d81f86af9c",
+  "log_head_hash": "ff19c861f8f436dd33fda436455e7d86e3c74863a58e2788ea4f0f42aec21452",
+  "log_head_seq": 108,
+  "previous_commit": "896969c3d7b51a0b2cdfb222261908593796abf5",
+  "previous_snapshot_hash": "cc5f50cf978c1634de175e57c515501253d40cc84bcb6953e7c8d2e2ab239fba",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "46b8d4ac-b27f-4d32-b70c-f8e2b2a24f58",
+  "snapshot_id": "25128b8d-7d87-41e3-9480-c546b37282bc",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -658,12 +658,15 @@
           },
           {
             "activity_id": "m5-vector",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           }
         ],
-        "activities_passed": 2,
+        "activities_passed": 3,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m5-dunder-methods"
@@ -779,7 +782,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 319
+    "xp_total": 325
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -795,6 +798,7 @@
     "work/m3-inheritance/m3-unique-list.py",
     "work/m4-polymorphism-abstraction/m4-car.py",
     "work/m4-polymorphism-abstraction/m4-fix-abstract.py",
-    "work/m4-polymorphism-abstraction/m4-shapes.py"
+    "work/m4-polymorphism-abstraction/m4-shapes.py",
+    "work/m5-dunder-methods/m5-vector.py"
   ]
 }
